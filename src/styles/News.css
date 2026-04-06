@@ -1,0 +1,161 @@
+.createevent {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.create-event-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.title, .content {
+    margin-bottom: 15px;
+}
+
+.title label, .content label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.title input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.content textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.list {
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    background: white;
+}
+
+.list label {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.list label:hover {
+    background: #f0f0f0;
+}
+
+.list input {
+    margin-right: 10px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.submitbtn {
+    flex: 1;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submitbtn:hover {
+    background: #218838;
+}
+
+.discardbth {
+    flex: 1;
+    padding: 10px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.discardbth:hover {
+    background: #c82333;
+}
+
+.createbtn {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.createbtn:hover {
+    background: #0056b3;
+}
+
+.eventcard {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.eventtitle {
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.eventcontent {
+    color: #666;
+    margin: 0 0 10px 0;
+}
+
+.eventcard small {
+    color: #999;
+    font-size: 12px;
+}
+
+h1 {
+    cursor: pointer;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+h1:hover {
+    color: #0056b3;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #555;
+    margin: 20px 0 10px 0;
+}
