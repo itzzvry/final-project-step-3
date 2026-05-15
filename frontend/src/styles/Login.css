@@ -1,0 +1,253 @@
+/* Register.css - Бело-синяя тема для страницы регистрации */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.register-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 1rem;
+}
+
+.register-container .card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.register-container .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 25px 30px -12px rgba(0, 0, 0, 0.15);
+}
+
+.register-container h1 {
+  color: #0f172a;
+  font-size: 1.875rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1.75rem;
+  letter-spacing: -0.025em;
+}
+
+.register-container input,
+.register-container select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background: white;
+  font-family: inherit;
+}
+
+.register-container input:focus,
+.register-container select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.register-container input::placeholder {
+  color: #94a3b8;
+}
+
+.register-container input:disabled,
+.register-container select:disabled {
+  background: #f8fafc;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.register-container select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%2364748b' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 1.25rem;
+}
+
+/* Кнопки */
+.register-container button {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 0.5rem;
+  font-family: inherit;
+}
+
+.register-container button:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.register-container button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.register-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Группа кнопок для второго шага */
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.buttons button {
+  flex: 1;
+}
+
+.buttons button:first-child {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.buttons button:first-child:hover:not(:disabled) {
+  background: #e2e8f0;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.buttons button:last-child {
+  background: #2563eb;
+}
+
+.buttons button:last-child:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+/* Ссылка для входа */
+.auth-link {
+  margin-top: 1.5rem;
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.auth-link p {
+  color: #475569;
+  font-size: 0.875rem;
+}
+
+.link {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Сообщение об ошибке или успехе */
+.msg {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  text-align: center;
+  font-size: 0.875rem;
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Стили для разных типов сообщений (можно добавить в зависимости от msg) */
+.msg.error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+}
+
+.msg.success {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #bbf7d0;
+}
+
+/* Анимация появления */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-container .card {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 480px) {
+  .register-container .card {
+    padding: 1.5rem;
+  }
+
+  .register-container h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .register-container input,
+  .register-container select {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .register-container button {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+  }
+
+  .buttons {
+    gap: 0.75rem;
+  }
+
+  .auth-link {
+    margin-top: 1.25rem;
+    padding-top: 0.875rem;
+  }
+}
+
+/* Стили для поля группы (можно добавить подсказку) */
+input[name="group_name"]::placeholder {
+  color: #94a3b8;
+}
+
+/* Дополнительно: стили для поля group_name с пояснением */
+.input-hint {
+  font-size: 0.7rem;
+  color: #94a3b8;
+  margin-top: -0.75rem;
+  margin-bottom: 0.75rem;
+  padding-left: 0.25rem;
+}
