@@ -325,7 +325,7 @@ const Feed = () => {
     };
     const ViewProfile = async (userId) => {
     if (!userId) {
-        console.error("❌ ViewProfile called with undefined userId");
+        console.error("ViewProfile called with undefined userId");
         return;
     }
 
@@ -454,7 +454,7 @@ const Feed = () => {
                                 className="post-channel"
                                 onClick={() => fetchChannelInfo(post.channel_name)}
                             >
-                                📺 {post.channel_name}
+                                 {post.channel_name}
                             </div>
                         </div>
                     </div>
@@ -473,7 +473,7 @@ const Feed = () => {
 
                 <div className="post-footer">
                     <div className="post-stats">
-                        <span>💬 {post.comments_count || 0} комментариев</span>
+                        <span> {post.comments_count || 0} комментариев</span>
                     </div>
                 </div>
 
@@ -677,15 +677,15 @@ const Feed = () => {
 
                         <div className="post-detail-info">
                             <div className="post-meta">
-                                <span>📺 {selectedPost.channel_name}</span>
-                                <span>✍️ {selectedPost.author_name}</span>
-                                <span>🕐 {formatDate(selectedPost.created_at)}</span>
+                                <span>{selectedPost.channel_name}</span>
+                                <span> {selectedPost.author_name}</span>
+                                <span> {formatDate(selectedPost.created_at)}</span>
                             </div>
                             <div className="post-detail-content">{selectedPost.content}</div>
                         </div>
 
                         <div className="comments-section">
-                            <h3>💬 Комментарии ({selectedPost.comments?.length || 0})</h3>
+                            <h3>Комментарии ({selectedPost.comments?.length || 0})</h3>
 
                             <div className="comments-list">
                                 {selectedPost.comments?.length === 0 ? (
@@ -697,7 +697,7 @@ const Feed = () => {
                                         <div key={comment.id} className="comment-item">
                                             <div className="comment-header">
                                                 <span className="comment-author">
-                                                    👤 {comment.author_name}
+                                                     {comment.author_name}
                                                 </span>
                                                 <span className="comment-date">
                                                     {formatDate(comment.created_at)}

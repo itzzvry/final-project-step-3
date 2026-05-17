@@ -1,4 +1,4 @@
-/* Auth.css - Бело-синяя тема для страницы входа */
+
 
 * {
   margin: 0;
@@ -91,14 +91,12 @@
 .auth-card button {
   width: 100%;
   padding: 0.75rem 1rem;
-  background: #2563eb;
   color: white;
   border: none;
   border-radius: 0.75rem;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s;
   margin-top: 0.5rem;
   font-family: inherit;
 }
@@ -133,29 +131,8 @@
   text-decoration: underline;
 }
 
-/* Адаптивность для мобильных устройств */
-@media (max-width: 480px) {
-  .auth-card {
-    padding: 1.5rem;
-  }
 
-  .auth-card h1 {
-    font-size: 1.5rem;
-    margin-bottom: 1.25rem;
-  }
 
-  .auth-card input {
-    padding: 0.625rem 0.875rem;
-    font-size: 0.875rem;
-  }
-
-  .auth-card button {
-    padding: 0.625rem 0.875rem;
-    font-size: 0.875rem;
-  }
-}
-
-/* Анимация появления */
 @keyframes fadeIn {
   from {
     opacity: 0;

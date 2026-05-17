@@ -90,7 +90,6 @@ const Register = () => {
                 throw new Error(data.error || "Registration failed");
             }
             
-            alert("Регистрация успешна!");
             navigate('/');
         } catch (error) {
             console.error("Registration error:", error);
@@ -170,6 +169,7 @@ const Register = () => {
                         <input 
                             type="text" 
                             name="group_name" 
+                            placeholder="Ваша группа"
                             value={user.group_name}
                             onChange={handleChange}
                             disabled={loading}

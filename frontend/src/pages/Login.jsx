@@ -55,7 +55,7 @@ const Login = ({onLogin, onSwitch}) => {
                 localStorage.setItem("user", JSON.stringify(data.user));
             }
 
-            alert("Вход выполнен успешно!");
+           
             navigate("/feed");
         } catch (error) {
             console.error("Login error:", error);

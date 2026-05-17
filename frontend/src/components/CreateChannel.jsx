@@ -116,7 +116,7 @@ export default function CreateChannel({ showcc, Setshowcc, onChannelCreated }) {
             }
         } catch (err) {
             console.error("Network error:", err);
-            setError("Ошибка соединения с сервером. Проверьте, запущен ли сервер.");
+            setError("Ошибка соединения с сервером.");
         } finally {
             setLoading(false);
         }
@@ -142,13 +142,13 @@ export default function CreateChannel({ showcc, Setshowcc, onChannelCreated }) {
                 <div className="card-body">
                     {error && (
                         <div className="error-message">
-                            ⚠️ {error}
+                             {error}
                         </div>
                     )}
                     
                     {success && (
                         <div className="success-message">
-                            ✅ {success}
+                             {success}
                         </div>
                     )}
 

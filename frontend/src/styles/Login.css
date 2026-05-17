@@ -1,4 +1,4 @@
-/* Register.css - Бело-синяя тема для страницы регистрации */
+
 
 * {
   margin: 0;
@@ -81,30 +81,22 @@
   background-size: 1.25rem;
 }
 
-/* Кнопки */
+
 .register-container button {
   width: 100%;
   padding: 0.75rem 1rem;
-  background: #2563eb;
   color: white;
   border: none;
   border-radius: 0.75rem;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s;
   margin-top: 0.5rem;
   font-family: inherit;
 }
 
 .register-container button:hover:not(:disabled) {
-  background: #1d4ed8;
-  transform: translateY(-1px);
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-}
-
-.register-container button:active:not(:disabled) {
-  transform: translateY(0);
 }
 
 .register-container button:disabled {
@@ -112,7 +104,6 @@
   cursor: not-allowed;
 }
 
-/* Группа кнопок для второго шага */
 .buttons {
   display: flex;
   gap: 1rem;
@@ -141,7 +132,6 @@
   background: #1d4ed8;
 }
 
-/* Ссылка для входа */
 .auth-link {
   margin-top: 1.5rem;
   text-align: center;
@@ -166,7 +156,6 @@
   text-decoration: underline;
 }
 
-/* Сообщение об ошибке или успехе */
 .msg {
   margin-top: 1rem;
   padding: 0.75rem;
@@ -176,7 +165,6 @@
   animation: fadeIn 0.2s ease-out;
 }
 
-/* Стили для разных типов сообщений (можно добавить в зависимости от msg) */
 .msg.error {
   background: #fef2f2;
   color: #dc2626;
@@ -189,7 +177,6 @@
   border: 1px solid #bbf7d0;
 }
 
-/* Анимация появления */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -205,45 +192,11 @@
   animation: fadeIn 0.3s ease-out;
 }
 
-/* Адаптивность для мобильных устройств */
-@media (max-width: 480px) {
-  .register-container .card {
-    padding: 1.5rem;
-  }
 
-  .register-container h1 {
-    font-size: 1.5rem;
-    margin-bottom: 1.25rem;
-  }
-
-  .register-container input,
-  .register-container select {
-    padding: 0.625rem 0.875rem;
-    font-size: 0.875rem;
-    margin-bottom: 0.875rem;
-  }
-
-  .register-container button {
-    padding: 0.625rem 0.875rem;
-    font-size: 0.875rem;
-  }
-
-  .buttons {
-    gap: 0.75rem;
-  }
-
-  .auth-link {
-    margin-top: 1.25rem;
-    padding-top: 0.875rem;
-  }
-}
-
-/* Стили для поля группы (можно добавить подсказку) */
 input[name="group_name"]::placeholder {
   color: #94a3b8;
 }
 
-/* Дополнительно: стили для поля group_name с пояснением */
 .input-hint {
   font-size: 0.7rem;
   color: #94a3b8;
